@@ -52,7 +52,7 @@ Below is the output of the project:
 
 When we minimize the screen, the output is as shown below:\
 ![](https://github.com/ManeeshaKondisetty/ICP3/blob/main/Web_Lesson3/InClassProgramming/RWD%20Task/input/SampleImages/rwd2.jpeg)\
-![](https://github.com/ManeeshaKondisetty/ICP3/blob/main/Web_Lesson3/InClassProgramming/RWD%20Task/input/SampleImages/rwd3.jpeg)
+![](https://github.com/ManeeshaKondisetty/ICP3/blob/main/Web_Lesson3/InClassProgramming/RWD%20Task/input/SampleImages/rwd3.jpeg)\
 Source code-HTML:[Source code](https://github.com/ManeeshaKondisetty/ICP3/blob/main/Web_Lesson3/InClassProgramming/RWD%20Task/input/input.html)\
 Source code-CSS:https://github.com/ManeeshaKondisetty/ICP3/blob/main/Web_Lesson3/InClassProgramming/RWD%20Task/input/css/bootstrap.css
 
