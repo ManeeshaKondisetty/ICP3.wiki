@@ -46,7 +46,13 @@ In this task I have learnt about the implementation of bootstrap in order to sty
 Bootstrap's grid is used in order to complete the task.Also how to make the web page responsive. \
 I have used the `container-fluid` class in order to make the web page responsive. Another new learning is how to import new fonts for the web page.
 Use @font-face class and define the new font which can be referred in a class to change the font contained by the corresponding class.\
+Also explored on how to make the images resize according to the screen size.\
+Below is the output of the project:
+![](https://github.com/ManeeshaKondisetty/ICP3/blob/main/Web_Lesson3/InClassProgramming/RWD%20Task/input/SampleImages/RWD1.png)
 
-
-
+When we minimize the screen, the output is as shown below:\
+![](https://github.com/ManeeshaKondisetty/ICP3/blob/main/Web_Lesson3/InClassProgramming/RWD%20Task/input/SampleImages/rwd2.jpeg)\
+![](https://github.com/ManeeshaKondisetty/ICP3/blob/main/Web_Lesson3/InClassProgramming/RWD%20Task/input/SampleImages/rwd3.jpeg)
+Source code-HTML:[Source code](https://github.com/ManeeshaKondisetty/ICP3/blob/main/Web_Lesson3/InClassProgramming/RWD%20Task/input/input.html)\
+Source code-CSS:https://github.com/ManeeshaKondisetty/ICP3/blob/main/Web_Lesson3/InClassProgramming/RWD%20Task/input/css/bootstrap.css
 
